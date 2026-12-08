@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Md. Sarif Ahmed - Developer Banner"/>
+</p>
+
+<br/>
+
 # Hi, I'm Md. Sarif Ahmed 👋
 
 ### CSE Student | Software Engineering | AI/ML Research
