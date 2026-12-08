@@ -56,10 +56,14 @@
 </p>
 
 
-### 🔬 Current Focus
-- Exploring Wi-Fi CSI-based human activity and gesture recognition.
-- Developing lightweight ML models for edge devices.
-- Improving Data Structures & Algorithms and Software Engineering skills.
+## 🎯 Current Focus
+
+- Strengthening Data Structures & Algorithms.
+- Improving Software Engineering skills.
+- Exploring Wi-Fi CSI-based sensing with Machine Learning.
+- Experimenting with lightweight ML deployment on ESP32.
+- Learning research methodology and scientific paper writing.
+
 
 ### 📌 Featured Projects
 Coming soon...
