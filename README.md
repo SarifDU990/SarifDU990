@@ -1,3 +1,4 @@
+<!--
 <p align="center">
   <img src="./github_banner.png"
        width="100%"
@@ -5,6 +6,7 @@
 </p>
 
 <br/>
+-->
 
 # Hi, I'm Md. Sarif Ahmed 👋
 
