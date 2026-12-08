@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Md. Sarif Ahmed 👋
 
-<!--
-**SarifDU990/SarifDU990** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE Student | Software Engineering | AI/ML Research
 
-Here are some ideas to get you started:
+🎓 Computer Science & Engineering Student at the University of Dhaka, Bangladesh.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about building intelligent systems, developing reliable software, and exploring research-driven solutions to real-world problems.
+
+### 🚀 Areas of Interest
+- Artificial Intelligence & Machine Learning
+- Deep Learning & Data Science
+- Software Engineering
+- Edge AI & IoT
+- Wi-Fi Channel State Information (CSI)
+
+### 🛠️ Technical Skills
+- **Languages:** Python, C, C++, Java
+- **Tools:** Git, GitHub, VS Code, Arduino IDE
+- **Hardware:** ESP32, Arduino
+
+### 🔬 Current Focus
+- Exploring Wi-Fi CSI-based human activity and gesture recognition.
+- Developing lightweight ML models for edge devices.
+- Improving Data Structures & Algorithms and Software Engineering skills.
+
+### 📌 Featured Projects
+Coming soon...
+
+### 📫 Connect With Me
+- GitHub: https://github.com/SarifDU990
+
+---
+⭐ Always learning, building, and exploring new technologies.
