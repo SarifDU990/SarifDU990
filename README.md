@@ -35,8 +35,6 @@ Coming soon...
 
 ## 📊 GitHub Statistics
 
-## 📊 GitHub Statistics
+![GitHub Stats](./profile/stats.svg)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SarifDU990&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SarifDU990&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](./profile/top-langs.svg)
