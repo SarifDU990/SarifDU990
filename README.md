@@ -10,11 +10,14 @@
 
 # Hi, I'm Md. Sarif Ahmed 👋
 
-### CSE Student | Software Engineering | AI/ML Research
+## 👨‍💻 About Me
 
-🎓 Computer Science & Engineering Student at the University of Dhaka, Bangladesh.
-
-I'm passionate about building intelligent systems, developing reliable software, and exploring research-driven solutions to real-world problems.
+- 🎓 CSE student at the **University of Dhaka, Bangladesh**.
+- 💻 Interested in Software Engineering and intelligent system development.
+- 🤖 Exploring Artificial Intelligence, Machine Learning, and Deep Learning.
+- 🔬 Interested in research-driven solutions to real-world problems.
+- 🌱 Continuously learning, experimenting, and building practical projects.
+- 🎯 Aspiring to become a skilled Software Engineer and AI/ML Researcher.
 
 <h2>🎯 Areas of Interest</h2>
 
