@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./github-banner.png" width="100%" alt="Md. Sarif Ahmed - Developer Banner"/>
+  <img src="./Md. Sarif Ahmed_ AI Tech Portfolio.png" width="100%" alt="Md. Sarif Ahmed - Developer Banner"/>
 </p>
 
 <br/>
