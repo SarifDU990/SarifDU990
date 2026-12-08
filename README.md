@@ -16,8 +16,6 @@
 
 I'm passionate about building intelligent systems, developing reliable software, and exploring research-driven solutions to real-world problems.
 
-### 🚀 Areas of Interest
-
 <h2>🎯 Areas of Interest</h2>
 
 <p>
@@ -30,7 +28,6 @@ I'm passionate about building intelligent systems, developing reliable software,
 </p>
 
 
-### 🛠️ Technical Skills
 
 <h2>💻 Tech Stack & Tools</h2>
 
